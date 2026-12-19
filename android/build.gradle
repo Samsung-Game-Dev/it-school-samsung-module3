@@ -1,7 +1,7 @@
 android {
     namespace "ru.samsung.gamestudio"
-    buildToolsVersion "34.0.0"
-    compileSdkVersion 34
+    buildToolsVersion "33.0.2"
+    compileSdkVersion 33
     sourceSets {
         main {
             manifest.srcFile 'AndroidManifest.xml'
@@ -20,7 +20,7 @@ android {
     defaultConfig {
         applicationId "ru.samsung.gamestudio"
         minSdkVersion 19
-        targetSdkVersion 34
+        targetSdkVersion 33
         versionCode 1
         versionName "1.0"
     }
