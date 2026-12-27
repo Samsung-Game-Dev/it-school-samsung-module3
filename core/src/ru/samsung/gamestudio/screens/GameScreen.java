@@ -12,7 +12,7 @@ import ru.samsung.gamestudio.objects.ShipObject;
 
 public class GameScreen extends ScreenAdapter {
 
-    MyGdxGame myGdxGame;
+    private MyGdxGame myGdxGame;
     ShipObject shipObject;
 
 
