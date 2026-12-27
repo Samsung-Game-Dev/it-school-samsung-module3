@@ -15,7 +15,7 @@ import java.util.ArrayList;
 
 public class GameScreen extends ScreenAdapter {
 
-    MyGdxGame myGdxGame;
+    private MyGdxGame myGdxGame;
     GameSession gameSession;
     ShipObject shipObject;
 
